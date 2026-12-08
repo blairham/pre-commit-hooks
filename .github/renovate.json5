@@ -1,0 +1,8 @@
+// https://docs.renovatebot.com/configuration-options/
+//
+// Everything is in the shared preset in blairham/.github, which every blairham
+// repository extends; this repository adds nothing to it.
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: ["github>blairham/.github//renovate/default.json5"],
+}
